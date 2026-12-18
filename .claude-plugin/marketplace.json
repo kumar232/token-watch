@@ -1,0 +1,6 @@
+{
+  "name": "token-watch",
+  "owner": { "name": "kumar232" },
+  "description": "Mods that keep Claude Code's token and context usage visible while you work.",
+  "plugins": [{ "name": "token-watch", "source": "./" }]
+}

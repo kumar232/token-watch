@@ -1,0 +1,45 @@
+{
+  "name": "token-watch",
+  "version": "0.1.0",
+  "description": "Keeps token and context usage visible: status line, live pane and threshold alerts.",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "amberAt": {
+      "type": "number",
+      "description": "Context % where the status line turns amber",
+      "default": 60,
+      "title": "Amber at (%)"
+    },
+    "redAt": {
+      "type": "number",
+      "description": "Context % where the status line turns red",
+      "default": 85,
+      "title": "Red at (%)"
+    },
+    "alertAt": {
+      "type": "string",
+      "description": "Context % marks that raise a toast, comma separated",
+      "default": "75,90",
+      "title": "Alert marks (%)"
+    },
+    "turnsShown": {
+      "type": "number",
+      "description": "How many recent turns the pane lists",
+      "default": 10,
+      "title": "Turns shown in pane"
+    },
+    "openPaneOnStart": {
+      "type": "boolean",
+      "description": "Open the pane when a session starts",
+      "default": true,
+      "title": "Open pane on start"
+    },
+    "showStatusLine": {
+      "type": "boolean",
+      "description": "Show the context entry in the status line",
+      "default": true,
+      "title": "Show status line entry"
+    }
+  },
+  "license": "MIT"
+}
